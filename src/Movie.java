@@ -17,6 +17,9 @@ public class Movie
     }
 
 
+    public int getId() {
+        return id;
+    }
 
     public GENRE getGenre() {
         return Genre;
